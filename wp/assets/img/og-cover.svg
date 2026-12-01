@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#1C2541"/>
+  <rect x="60" y="60" width="1080" height="510" rx="16" fill="#F6F1E6" opacity=".07"/>
+  <text x="600" y="280" text-anchor="middle" font-family="Georgia,serif" font-size="64" font-weight="600" fill="#F6F1E6">Raíces de Bienestar</text>
+  <text x="600" y="340" text-anchor="middle" font-family="system-ui,sans-serif" font-size="22" fill="#B9C0D2">Tradición, ciencia y bienestar natural</text>
+  <rect x="490" y="380" width="220" height="4" rx="2" fill="#B64A2B"/>
+  <text x="600" y="440" text-anchor="middle" font-family="system-ui,sans-serif" font-size="16" fill="#5F6B82">VOE GROUP LLC — Wyoming, EE.UU.</text>
+</svg>
